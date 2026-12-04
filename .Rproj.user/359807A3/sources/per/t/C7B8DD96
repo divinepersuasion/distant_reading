@@ -1,0 +1,27 @@
+{
+    "id": "C7B8DD96",
+    "path": "~/GitHub/divinepersuasion/distant_reading/scripts/03_reseau.R",
+    "project_path": "scripts/03_reseau.R",
+    "type": "r_source",
+    "hash": "2210586640",
+    "contents": "",
+    "dirty": false,
+    "created": 1796300429538.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "14,0",
+        "scrollLine": "5"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796301955,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796301955573,
+    "read_only": false,
+    "read_only_alternatives": []
+}

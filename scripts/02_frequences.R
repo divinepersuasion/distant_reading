@@ -101,3 +101,20 @@ if (nrow(tab) > 1 && ncol(tab) > 1) {
   print(fisher.test(tab, simulate.p.value = TRUE, B = 10000))
 }
 
+#Calcul de fréquence par oeuvre ou groupe d'oeuvres
+freq_textes <- function(textes) {
+  n_mots <- taille %>%
+    filter(oeuvre %in% textes) %>%
+    summarise(total = sum(taille_oeuvre)) %>%
+    pull(total)
+  
+  m %>%
+    filter(oeuvre %in% textes) %>%
+    count(ref, name = "n") %>%
+    mutate(part    = n / sum(n),
+           par_10k = n / n_mots * 1e4) %>%
+    arrange(desc(n))
+}
+
+freq_textes("Teradnat")                           # un seul texte
+freq_textes(c("Teradnat", "Apologeticum"))        # deux textes regroupés

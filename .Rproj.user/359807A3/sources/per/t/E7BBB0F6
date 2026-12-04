@@ -1,0 +1,27 @@
+{
+    "id": "E7BBB0F6",
+    "path": "~/GitHub/divinepersuasion/distant_reading/scripts/04_comparaisons.R",
+    "project_path": "scripts/04_comparaisons.R",
+    "type": "r_source",
+    "hash": "702201983",
+    "contents": "",
+    "dirty": false,
+    "created": 1796302254116.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "8,45",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796304367,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796304367035,
+    "read_only": false,
+    "read_only_alternatives": []
+}
